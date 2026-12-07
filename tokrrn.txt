@@ -1,0 +1,8 @@
+tokrrn 
+glpat-ZmBUnvXrUfNTffWmZqJYVm86MQp1OmkH.01.0w0ipb8yn
+
+git clone https://oauth2:glpat-ZmBUnvXrUfNTffWmZqJYVm86MQp1OmkH.01.0w0ipb8yn@gitlab.nk-analytics.com/afristay_group/afristayV1.git
+
+11
+
+https://gitlab.nk-analytics.com/afristay_group/afristayV1.git
